@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail
+TC-001,Normal input with 160 valid records,160 valid and 0 invalid records,160 valid and 0 invalid records,PASS
+TC-002,Invalid quantity containing abc,Invalid quantity should be detected,Invalid quantity logged in error-log.txt,PASS
+TC-003,Missing input CSV file,Program should display input file not found error,FileNotFoundError handled by parser,PASS
